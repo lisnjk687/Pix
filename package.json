@@ -1,8 +1,14 @@
 {
   "scripts": {
-    "build": "vite build"
+    "build": "vite build",
+    "lint:js": "eslint script.js",
+    "lint:css": "stylelint style.css",
+    "format:check": "prettier --check ."
   },
   "devDependencies": {
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "stylelint": "^16.0.0",
     "vite": "^6.0.0"
   }
 }
