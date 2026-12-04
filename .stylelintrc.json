@@ -1,0 +1,5 @@
+{
+  "rules": {
+    "declaration-property-no-unknown": true
+  }
+}
