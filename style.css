@@ -1,3 +1,9 @@
 .card {
-  color: red;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0f766e, #155e75);
+  padding: 2rem 3rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.22);
+  font: 600 2rem/1.2 system-ui, sans-serif;
+  text-align: center;
 }
